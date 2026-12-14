@@ -1,5 +1,31 @@
 [
   {
+    "id": "m_for_a_few_dollars_more",
+    "createdAt": 1797230100000,
+    "title": "黄昏双镖客",
+    "director": "赛尔乔·莱昂内",
+    "year": "1965",
+    "watchDate": "2026-12-14",
+    "genre": "西部",
+    "poster": "",
+    "rating": "5.0",
+    "review": "",
+    "hiddenIndex": 10000
+  },
+  {
+    "id": "m_hamilton",
+    "createdAt": 1797230090000,
+    "title": "汉密尔顿",
+    "director": "托马斯·凯尔",
+    "year": "2020",
+    "watchDate": "2026-12-14",
+    "genre": "歌舞, 历史",
+    "poster": "",
+    "rating": "9.0",
+    "review": "",
+    "hiddenIndex": 10000
+  },
+  {
     "id": "m_cosmos_editorial",
     "createdAt": 1796873520005,
     "title": "宇宙探索编辑部",
