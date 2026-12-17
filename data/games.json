@@ -151,6 +151,16 @@
     "rating": "9.0"
   },
   {
+    "id": "g_inscryption",
+    "title": "邪恶冥刻",
+    "rating": "9.0"
+  },
+  {
+    "id": "g_nioh3",
+    "title": "仁王3",
+    "rating": "9.0"
+  },
+  {
     "id": "g_7dtd",
     "title": "七日杀",
     "rating": "8.0"
@@ -353,6 +363,21 @@
   {
     "id": "g_it_takes_two",
     "title": "双人成行",
+    "rating": "8.0"
+  },
+  {
+    "id": "g_ddlc",
+    "title": "心跳文学部",
+    "rating": "8.0"
+  },
+  {
+    "id": "g_sekiro",
+    "title": "只狼",
+    "rating": "8.0"
+  },
+  {
+    "id": "g_rhythm_doctor",
+    "title": "节奏医生",
     "rating": "8.0"
   },
   {
@@ -568,6 +593,16 @@
   {
     "id": "g_marvel_rivals",
     "title": "漫威争锋",
+    "rating": "7.0"
+  },
+  {
+    "id": "g_phantom_blade_zero",
+    "title": "影之刃零",
+    "rating": "7.0"
+  },
+  {
+    "id": "g_spiritfarer",
+    "title": "灵魂摆渡",
     "rating": "7.0"
   },
   {
@@ -836,6 +871,36 @@
     "rating": "6.0"
   },
   {
+    "id": "g_toem",
+    "title": "toem",
+    "rating": "6.0"
+  },
+  {
+    "id": "g_aion2",
+    "title": "永恒之塔2",
+    "rating": "6.0"
+  },
+  {
+    "id": "g_cruel_rain",
+    "title": "暴杀残雨之夜",
+    "rating": "6.0"
+  },
+  {
+    "id": "g_helldivers2",
+    "title": "绝地潜兵2",
+    "rating": "6.0"
+  },
+  {
+    "id": "g_hogwarts_legacy",
+    "title": "霍格沃茨之遗",
+    "rating": "6.0"
+  },
+  {
+    "id": "g_moving_out_2",
+    "title": "胡闹搬家2",
+    "rating": "6.0"
+  },
+  {
     "id": "g_curious_expedition2",
     "title": "奇妙探险队2",
     "rating": "5.0"
@@ -991,11 +1056,6 @@
     "rating": "5.0"
   },
   {
-    "id": "g_ddlc",
-    "title": "心跳文学部",
-    "rating": "5.0"
-  },
-  {
     "id": "g_doom_eternal",
     "title": "doom eternal",
     "rating": "5.0"
@@ -1066,16 +1126,6 @@
     "rating": "5.0"
   },
   {
-    "id": "g_sekiro",
-    "title": "只狼",
-    "rating": "5.0"
-  },
-  {
-    "id": "g_toem",
-    "title": "toem",
-    "rating": "5.0"
-  },
-  {
     "id": "g_rogue_trader",
     "title": "战锤：行商浪人",
     "rating": "5.0"
@@ -1113,6 +1163,16 @@
   {
     "id": "g_warframe",
     "title": "星际战甲",
+    "rating": "5.0"
+  },
+  {
+    "id": "g_valheim",
+    "title": "英灵神殿",
+    "rating": "5.0"
+  },
+  {
+    "id": "g_project_zomboid",
+    "title": "僵尸毁灭工程",
     "rating": "5.0"
   },
   {
@@ -1336,6 +1396,21 @@
     "rating": "4.0"
   },
   {
+    "id": "g_deep_space_pawn",
+    "title": "深空当铺：可能是偷的",
+    "rating": "4.0"
+  },
+  {
+    "id": "g_sudoku_universe",
+    "title": "数独宇宙",
+    "rating": "4.0"
+  },
+  {
+    "id": "g_thehunter",
+    "title": "猎人：荒野的召唤",
+    "rating": "4.0"
+  },
+  {
     "id": "g_borderlands_2",
     "title": "无主之地2",
     "rating": "3.0"
@@ -1371,6 +1446,11 @@
     "rating": "3.0"
   },
   {
+    "id": "g_deathcoming",
+    "title": "DeathComing",
+    "rating": "3.0"
+  },
+  {
     "id": "g_euro_truck_simulator_2",
     "title": "欧洲卡车模拟2",
     "rating": "2.0"
@@ -1403,6 +1483,21 @@
   {
     "id": "g_dont_starve",
     "title": "饥荒",
+    "rating": "2.0"
+  },
+  {
+    "id": "g_climber_animals",
+    "title": "Climber Animals: Together",
+    "rating": "2.0"
+  },
+  {
+    "id": "g_hacknet",
+    "title": "Hacknet",
+    "rating": "2.0"
+  },
+  {
+    "id": "g_sudoku_killer",
+    "title": "数独杀手",
     "rating": "2.0"
   },
   {
