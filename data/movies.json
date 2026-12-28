@@ -1,5 +1,18 @@
 [
   {
+    "id": "m_the_thing",
+    "createdAt": 1798428474940,
+    "title": "怪形",
+    "director": "约翰·卡朋特",
+    "year": "1982",
+    "watchDate": "2026-12-28",
+    "genre": "科幻, 恐怖, 惊悚",
+    "poster": "",
+    "rating": "7.0",
+    "review": "",
+    "hiddenIndex": 10000
+  },
+  {
     "id": "m_the_father",
     "createdAt": 1798170120000,
     "title": "困在时间里的父亲",
